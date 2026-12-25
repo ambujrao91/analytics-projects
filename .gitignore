@@ -1,0 +1,7 @@
+data/
+outputs/
+work/
+__pycache__/
+*.xlsx
+*.csv
+.ipynb_checkpoints/
